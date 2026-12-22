@@ -52,7 +52,7 @@ ul{text-align:left;font-size:13px;color:#444;word-break:break-all;padding-left:2
     var bytes = Uint8Array.from(atob(b), function(c){ return c.charCodeAt(0); });
     var data = JSON.parse(new TextDecoder().decode(bytes));
     if (data.n) document.getElementById('title').textContent = String(data.n).slice(0, 40);
-    (data.tiles || []).slice(0, 4).forEach(function(x){
+    (data.tiles || []).slice(0, 9).forEach(function(x){
       if (!x || !/^https?:\/\//i.test(x.u || '')) return;
       var li = document.createElement('li');
       li.textContent = String(x.u).slice(0, 300);
